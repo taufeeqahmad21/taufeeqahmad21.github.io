@@ -1,12 +1,12 @@
 import type { Project } from "@/types/content";
+import chatToolboxChatReport from "@/assets/projects/chat-toolbox-chat-report.webp";
+import chatToolboxDarkMode from "@/assets/projects/chat-toolbox-dark-mode.webp";
+import chatToolboxDirectChat from "@/assets/projects/chat-toolbox-direct-chat.webp";
+import chatToolboxIcon from "@/assets/projects/chat-toolbox-icon.png";
+import chatToolboxOverview from "@/assets/projects/chat-toolbox-overview.webp";
+import chatToolboxStatusSaver from "@/assets/projects/chat-toolbox-status-saver.webp";
 import kalyvorHome from "@/assets/projects/kalyvor-home.webp";
 import kalyvorIcon from "@/assets/projects/kalyvor-icon.png";
-import waToolboxDirectChat from "@/assets/projects/wa-toolbox-direct-chat.webp";
-import waToolboxIcon from "@/assets/projects/wa-toolbox-icon.png";
-import waToolboxOverview from "@/assets/projects/wa-toolbox-overview.webp";
-import waToolboxSavedMessages from "@/assets/projects/wa-toolbox-saved-messages.webp";
-import waToolboxStatusSaver from "@/assets/projects/wa-toolbox-status-saver.webp";
-import waToolboxTools from "@/assets/projects/wa-toolbox-tools.webp";
 
 /**
  * Projects shown on the site, in display order.
@@ -24,20 +24,32 @@ import waToolboxTools from "@/assets/projects/wa-toolbox-tools.webp";
  */
 export const projects: Project[] = [
   {
-    slug: "wa-toolbox",
-    name: "WA Toolbox",
+    // Formerly "WA Toolbox"; renamed with the November 2026 redesign. Same Play listing.
+    slug: "chat-toolbox",
+    name: "Chat Toolbox",
     category: "Android Application",
     platform: "android",
     status: "published",
     description:
-      "An all-in-one Android utility app for messaging, bringing together direct chat without saving numbers, a status saver, QR code tools, a text repeater, fancy text and saved messages.",
+      "Every chat tool in one fast Android app: direct chat without saving numbers, a status saver, Chat Report, a video splitter, a storage cleaner and bulk messages. No sign-up, and everything runs on the phone.",
     details: [
-      { label: "Platform", text: "Native Android app, published on Google Play." },
-      { label: "Product", text: "Multiple messaging utilities in one fast, lightweight app." },
+      { label: "Platform", text: "Native Android app on Google Play, published under Kalyvor." },
+      { label: "Product", text: "10 tools in one lightweight app, with dark mode, 6 colour themes and 6 languages." },
+      { label: "Business", text: "Free with ads, plus a one-time Pro upgrade." },
     ],
-    features: ["Direct Chat", "Status Saver", "QR Tools", "Text Repeater", "Fancy Text", "Saved Messages", "Cleaner"],
+    features: [
+      "Direct Chat",
+      "Status Saver",
+      "Chat Report",
+      "Video Splitter",
+      "Cleaner",
+      "Bulk Message",
+      "Fancy Text",
+      "Text Repeater",
+      "QR Tools",
+    ],
     technologies: ["Kotlin", "Android SDK", "AdMob"],
-    icon: waToolboxIcon,
+    icon: chatToolboxIcon,
     tint: "emerald",
     links: {
       live: "https://play.google.com/store/apps/details?id=com.watoolbox.app",
@@ -47,11 +59,11 @@ export const projects: Project[] = [
       kind: "screenshots",
       caption: "Screenshots · Google Play",
       images: [
-        { src: waToolboxOverview, alt: "WA Toolbox Google Play screenshot showing the app's home screen of tools" },
-        { src: waToolboxDirectChat, alt: "WA Toolbox Google Play screenshot of the Direct Chat screen" },
-        { src: waToolboxStatusSaver, alt: "WA Toolbox Google Play screenshot of the Status Saver screen" },
-        { src: waToolboxTools, alt: "WA Toolbox Google Play screenshot of the Tools screen" },
-        { src: waToolboxSavedMessages, alt: "WA Toolbox Google Play screenshot of the Saved Messages screen" },
+        { src: chatToolboxOverview, alt: "Chat Toolbox Google Play screenshot: home screen with every chat tool in one place" },
+        { src: chatToolboxChatReport, alt: "Chat Toolbox Google Play screenshot: Chat Report showing a chat in numbers" },
+        { src: chatToolboxStatusSaver, alt: "Chat Toolbox Google Play screenshot: Status Saver with save-all in one tap" },
+        { src: chatToolboxDirectChat, alt: "Chat Toolbox Google Play screenshot: Direct Chat, messaging a number without saving it" },
+        { src: chatToolboxDarkMode, alt: "Chat Toolbox Google Play screenshot: the home screen in dark mode" },
       ],
     },
     featured: true,

@@ -20,7 +20,7 @@ export function withBasePath(path: string): string {
   return `${base}${path.startsWith("/") ? path : `/${path}`}`;
 }
 
-/** "InvoiceFlow" → "IF", "WA Toolbox" → "WT": capitals first, falling back to the first two letters. */
+/** "InvoiceFlow" → "IF", "Chat Toolbox" → "CT": capitals first, falling back to the first two letters. */
 export function initials(name: string): string {
   const caps = name.match(/[A-Z]/g)?.join("") ?? "";
   return (caps.length >= 2 ? caps : name).slice(0, 2).toUpperCase();

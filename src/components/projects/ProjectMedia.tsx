@@ -37,7 +37,7 @@ export function ScreenshotGallery({ images, label }: { images: ProjectScreenshot
         <li
           key={image.alt}
           className={cn(
-            "relative aspect-[3/4] w-[58%] shrink-0 snap-center overflow-hidden rounded-2xl border border-line-strong bg-surface-2 shadow-raised transition-transform duration-(--duration-image) ease-(--ease-out-expo) sm:w-[34%] lg:w-[17.5%]",
+            "relative aspect-[9/16] w-[58%] shrink-0 snap-center overflow-hidden rounded-2xl border border-line-strong bg-surface-2 shadow-raised transition-transform duration-(--duration-image) ease-(--ease-out-expo) sm:w-[34%] lg:w-[17.5%]",
             // Odd screenshots sit lower for a staggered row; every screenshot lifts 8px on hover.
             i % 2 === 1 ? "lg:translate-y-8 lg:hover:translate-y-6" : "lg:hover:-translate-y-2",
           )}

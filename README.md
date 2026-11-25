@@ -46,10 +46,9 @@ shows an honest "pending" state instead of a broken link) or explicitly flagged 
 | GitHub profile URL | `src/data/profile.ts` → `socials.github.href` | ✅ Set |
 | LinkedIn URL | `src/data/profile.ts` → `socials.linkedin.href` | ✅ Set |
 | Résumé PDF | edit `resume/resume.html`, then `pnpm resume` (macOS + Chrome) to regenerate `public/Taufeeq-Ahmad-Resume.pdf` | ✅ `resumeUrl: "/Taufeeq-Ahmad-Resume.pdf"` |
-| Project live/source links | `src/data/projects.ts` → `links` | ✅ WA Toolbox (Google Play) and Kalyvor (kalyvor.com) set; InvoiceFlow pending (in development); no public source repos |
-| Project screenshots | `src/data/projects.ts` → `preview` | ✅ Real screenshots for WA Toolbox and Kalyvor; InvoiceFlow uses a labelled mockup |
+| Project live/source links | `src/data/projects.ts` → `links` | ✅ Chat Toolbox, formerly WA Toolbox (Google Play) and Kalyvor (kalyvor.com) set; InvoiceFlow pending (in development); no public source repos |
+| Project screenshots | `src/data/projects.ts` → `preview` | ✅ Real screenshots for Chat Toolbox and Kalyvor; InvoiceFlow uses a labelled mockup |
 | Professional experience | `src/data/experience.ts` | ✅ Senior Android Developer at My Taxi Ride (MTR), February 2021 – Present, with confirmed responsibilities and stack |
-| Product journey | `src/data/journey.ts` | ✅ Independent product work (WA Toolbox, Kalyvor, InvoiceFlow), shown separately from employment; no dates or metrics |
 
 Search the codebase for `PLACEHOLDER`, `null` links and `isPlaceholder: true` to find what is still pending.
 

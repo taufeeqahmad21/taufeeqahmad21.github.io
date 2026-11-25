@@ -9,8 +9,8 @@ const statusLabel: Record<Project["status"], string> = {
   "in-development": "In development",
 };
 
-const waToolbox = getProject("wa-toolbox");
-const peekShot = waToolbox.preview.kind === "screenshots" ? waToolbox.preview.images[1] : null;
+const chatToolbox = getProject("chat-toolbox");
+const peekShot = chatToolbox.preview.kind === "screenshots" ? chatToolbox.preview.images[1] : null;
 
 /**
  * Hero composition: a "product console" listing the real products with their real icons

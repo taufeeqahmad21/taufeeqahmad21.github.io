@@ -57,8 +57,8 @@ export type ProjectScreenshot = { src: StaticImageData; alt: string };
 export type ProjectPreview =
   /** A real website screenshot, shown in a browser frame. Import it statically so basePath is handled for you. */
   | { kind: "image"; src: StaticImageData; alt: string; caption: string }
-  /** Real app screenshots (e.g. from the store listing), shown side by side. */
-  | { kind: "screenshots"; images: ProjectScreenshot[]; caption: string }
+  /** Real app screenshots (e.g. from the store listing), shown side by side. Tablet apps use "landscape". */
+  | { kind: "screenshots"; images: ProjectScreenshot[]; caption: string; orientation?: "portrait" | "landscape" }
   /** A built-in, code-drawn illustration used until real screenshots exist. */
   | { kind: "mockup"; variant: "web-tools" | "android-invoice" | "android-generic" };
 
@@ -72,6 +72,13 @@ export type ProjectStatus = "published" | "live" | "in-development";
 export type Project = {
   slug: string;
   name: string;
+  /**
+   * - `work`: built in my role at an employer (shown under "Shipped at work").
+   * - `own`: my own product, designed and released end to end.
+   */
+  group: "work" | "own";
+  /** Employer the app was built at, for `work` projects. */
+  builtAt?: string;
   category: string;
   platform: "web" | "android";
   status: ProjectStatus;

@@ -1,10 +1,11 @@
+import { publishedAndroidApps } from "@/data/projects";
 import type { NavItem, SectionCopy } from "@/types/content";
 
 /** Primary navigation, in page order. */
 export const navItems: NavItem[] = [
   { id: "home", label: "Home" },
   { id: "experience", label: "Experience" },
-  { id: "work", label: "Products" },
+  { id: "work", label: "Work" },
   { id: "about", label: "About" },
   { id: "contact", label: "Contact" },
 ];
@@ -16,26 +17,26 @@ const yearsOfAndroid = Math.floor((Date.now() - careerStart.getTime()) / (365.25
 /** Hero proof points. Only facts confirmed on the resume; recomputed at build time. */
 export const heroStats: { value: number; suffix?: string; label: string }[] = [
   { value: yearsOfAndroid, suffix: "+", label: "Years building Android apps" },
-  { value: 2, label: "Ride-hailing & taxi platforms" },
-  { value: 3, label: "Products of my own, 2 live" },
+  { value: publishedAndroidApps.length, label: "Apps of mine live on Google Play" },
+  { value: 4, label: "Industries: mobility, retail, sales, workplace" },
 ];
 
 export const sections = {
   experience: {
     index: "01",
     eyebrow: "Experience",
-    title: `${yearsOfAndroid}+ years on apps people`,
-    accent: "ride with every day.",
+    title: `${yearsOfAndroid}+ years shipping apps`,
+    accent: "businesses depend on.",
     description:
-      "Real-time, location-based Android for ride-hailing and taxi platforms: tracking, booking, dispatch and in-trip messaging.",
+      "Production Android for dispatch, booking, point of sale, sales CRM and workplace attendance, from the first commit to Google Play.",
   },
   work: {
     index: "02",
-    eyebrow: "Products",
-    title: "Products I design,",
-    accent: "build and ship.",
+    eyebrow: "Work",
+    title: "Apps I've built",
+    accent: "and shipped.",
     description:
-      "Outside my day job I build my own products end to end. Two are live, an Android app on Google Play and a web platform I co-founded, and a third is in development.",
+      "Five production apps from my role at My Taxi Ride, then the products I build on my own. All of them are live, and the screenshots come from their Google Play listings.",
   },
   about: {
     index: "03",
@@ -49,19 +50,19 @@ export const sections = {
     title: "Have an idea? Let's build something",
     accent: "meaningful.",
     description:
-      "I'm open to senior Android and software engineering roles (remote) and product collaborations. Email is the quickest way to reach me.",
+      "I'm open to senior Android roles (remote), freelance projects and product collaborations. Email is the quickest way to reach me.",
   },
 } satisfies Record<string, SectionCopy>;
 
 export const about = {
   /** Large editorial statement at the top of the About section. */
   statement: {
-    lead: "I've spent my career on apps that have to work in real time,",
-    accent: "with a driver waiting and a passenger watching the map.",
+    lead: "I build software people use at work all day,",
+    accent: "so it has to be fast, stable and simple.",
   },
   paragraphs: [
-    "Since 2018 I've built Android for ride-hailing and taxi platforms, first at BrindaSoft and now at My Taxi Ride. That means live location, flaky networks, background work that has to survive the OS, and flows that can't afford to crash mid-trip. I've also built a push-to-talk voice app over MQTT and SignalR with long-running background services, and identity verification with AWS Face Liveness.",
-    "I work in Kotlin and Jetpack Compose and structure apps around MVVM and Clean Architecture, so features stay testable and the codebase stays easy to change. On the web I build with Next.js, React and TypeScript.",
-    "Outside work I ship my own products end to end: Chat Toolbox on Google Play (formerly WA Toolbox), Kalyvor, which I co-founded, and InvoiceFlow, now in development.",
+    "Since 2018 I've built production Android apps. At My Taxi Ride I'm the lead Android developer across the company's catalogue: the driver app for taxi and medical-transport dispatch, a white-label booking app that ships under several taxi brands, SmartPOS for restaurants and shops, Lingrio for sales teams and FacialClock for workplace attendance.",
+    "The hard parts are usually real-time or hardware: live jobs over MQTT, push-to-talk and in-app calls over SignalR and WebRTC, camera features with CameraX and ML Kit for barcode scanning and face detection, and background work that survives Android's limits. I write Java and Kotlin, structure apps with MVVM and Clean Architecture, and watch crash and ANR rates closely.",
+    "Outside work I ship my own products end to end: Chat Toolbox on Google Play, Kalyvor, a web platform I co-founded and built with Next.js and TypeScript, and InvoiceFlow, now in development.",
   ],
 };

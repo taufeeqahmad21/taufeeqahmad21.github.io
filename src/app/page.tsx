@@ -20,7 +20,7 @@ const personJsonLd = {
   jobTitle: profile.title,
   description: profile.positioning,
   url: `${siteUrl}/`,
-  knowsAbout: ["Android", "Kotlin", "Jetpack Compose", "Google Maps SDK", "Real-time location", "Next.js", "React", "TypeScript"],
+  knowsAbout: ["Android", "Java", "Kotlin", "Jetpack Compose", "MQTT", "WebRTC", "CameraX", "ML Kit", "Google Maps SDK", "Next.js", "TypeScript"],
   sameAs: [profile.socials.github.href, profile.socials.linkedin.href].filter(Boolean),
   ...(currentRole && {
     worksFor: {

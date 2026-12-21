@@ -9,13 +9,13 @@
 <meta charset="utf-8" />
 <title>Taufeeq Ahmad – Resume</title>
 <style>
-  @page { size: A4; margin: 16mm 16mm 14mm; }
+  @page { size: A4; margin: 12mm 14mm 11mm; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   body {
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-    font-size: 9.6pt;
-    line-height: 1.5;
+    font-size: 9pt;
+    line-height: 1.45;
     color: #1f2937;
   }
   a { color: inherit; text-decoration: none; }
@@ -29,7 +29,7 @@
   .contact { margin-top: 7pt; display: flex; flex-wrap: wrap; gap: 3pt 12pt; font-size: 8.6pt; color: #4b5563; }
   .contact span::before { content: ""; }
 
-  section { margin-top: 13pt; }
+  section { margin-top: 10pt; }
   h2 {
     font-size: 8.4pt; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
     color: #3b5bdb; margin-bottom: 6pt;
@@ -51,6 +51,9 @@
   .stack { margin-top: 4pt; font-size: 8.8pt; color: #4b5563; }
   .stack b { font-weight: 600; color: #374151; }
 
+  .apps { display: grid; grid-template-columns: 1fr 1fr; gap: 5pt 16pt; }
+  .apps .entry + .entry { margin-top: 0; }
+  .apps p { margin-top: 1pt; font-size: 8.9pt; color: #374151; }
   .skills { display: grid; grid-template-columns: 118pt 1fr; gap: 3pt 10pt; }
   .skills dt { font-weight: 600; color: #111827; }
   .skills dd { color: #374151; }
@@ -60,7 +63,7 @@
 <body>
   <header>
     <h1>Taufeeq Ahmad</h1>
-    <p class="title">Senior Android Developer · Real-Time &amp; Location-Based Apps <span class="loc">· Lahore, Pakistan · Open to remote</span></p>
+    <p class="title">Senior Android Developer · Java &amp; Kotlin · Real-Time Apps <span class="loc">· Lahore, Pakistan · Open to remote</span></p>
     <p class="contact">
       <a href="https://taufeeqahmad21.github.io/">taufeeqahmad21.github.io</a>
       <a href="mailto:taufeeqahmad2998@gmail.com">taufeeqahmad2998@gmail.com</a>
@@ -72,10 +75,9 @@
   <section>
     <h2>Profile</h2>
     <p class="summary">
-      Android engineer with 8+ years building real-time, location-based apps for ride-hailing and taxi
-      platforms, from live driver tracking to booking, dispatch and in-trip messaging. Works in Kotlin and
-      Jetpack Compose with MVVM and Clean Architecture, and builds full-stack web products with Next.js and
-      TypeScript. Co-founder of Kalyvor; ships independent products end to end, including Chat Toolbox on Google Play.
+      Senior Android developer with 8+ years shipping production apps in Java and Kotlin, across dispatch and booking,
+      restaurant POS, sales CRM and workplace attendance. Strong in real-time systems (MQTT, SignalR, WebRTC),
+      camera and on-device ML (CameraX, ML Kit) and app stability. Also builds web products with Next.js and TypeScript.
     </p>
   </section>
 
@@ -86,14 +88,15 @@
         <h3>Senior Android Developer <span class="org">· My Taxi Ride Inc. (New York, Remote)</span></h3>
         <span class="meta">Feb 2021 – Present</span>
       </div>
-      <p>Develop and maintain the Android apps for a real-time ride-hailing platform serving drivers and passengers.</p>
       <ul>
-        <li>Built live driver tracking and trip-status updates using Google Maps SDK, Firebase and MQTT.</li>
-        <li>Reduced crash and ANR rates by restructuring background processing and main-thread work.</li>
-        <li>Integrated REST APIs and push messaging for booking, dispatch and in-trip communication.</li>
-        <li>Improved app responsiveness and UX across the driver and passenger flows.</li>
+        <li>Lead developer of the driver app (10K+ downloads): job offers, navigation, real-time jobs over MQTT and push-to-talk over SignalR and WebRTC.</li>
+        <li>Built the white-label customer booking app, released as a separate branded app for each taxi company.</li>
+        <li>Built Lingrio solo, a sales CRM with a unified inbox and in-app WhatsApp calls, from first commit to Google Play in about five weeks.</li>
+        <li>Built SmartPOS for waiters and store staff: live tables, orders to the POS and kitchen, split bills and offline barcode scanning (ML Kit).</li>
+        <li>Built FacialClock solo, a face check-in attendance app using CameraX and ML Kit face detection.</li>
+        <li>Reduced crash and ANR rates by restructuring background processing and main-thread work. Also built the logistics, field-operations and mobile dispatcher apps.</li>
       </ul>
-      <p class="stack"><b>Stack:</b> Kotlin, Java, Jetpack Compose, Google Maps SDK, Firebase, MQTT, REST APIs, MVVM, Clean Architecture</p>
+      <p class="stack"><b>Stack:</b> Java, Kotlin, Jetpack Compose, Google Maps SDK, MQTT, SignalR, WebRTC, CameraX, ML Kit, Firebase, AWS Rekognition, Retrofit, MVVM</p>
     </div>
     <div class="entry">
       <div class="entry-head">
@@ -108,45 +111,46 @@
   </section>
 
   <section>
-    <h2>Products</h2>
-    <div class="entry">
-      <div class="entry-head">
-        <h3>Kalyvor <span class="org">· Co-Founder · Productivity web platform</span></h3>
-        <span class="meta">Nov 2026 – Present</span>
+    <h2>Selected apps &amp; products</h2>
+    <div class="apps">
+      <div class="entry">
+        <h3 class="entry-head"><span><b>MTR Driver</b> <span class="org">· Dispatch</span></span></h3>
+        <p>Job offers, turn-by-turn navigation and push-to-talk to dispatch. 10K+ downloads.</p>
       </div>
-      <p>
-        Tools-first platform bringing online tools for PDFs, images, documents, developers and everyday
-        calculations into one searchable place, with no account needed. Own product direction, architecture, UI and delivery.
-      </p>
-      <p class="stack"><b>Stack:</b> Next.js, TypeScript, Tailwind CSS · <a href="https://kalyvor.com/">kalyvor.com</a></p>
-    </div>
-    <div class="entry">
-      <div class="entry-head">
-        <h3>Chat Toolbox <span class="org">· Android app · formerly WA Toolbox</span></h3>
-        <span class="meta">Live on Google Play</span>
+      <div class="entry">
+        <h3 class="entry-head"><span><b>Taxi Booking App</b> <span class="org">· White-label</span></span></h3>
+        <p>Rides, deliveries, hourly hire, live driver tracking, ratings and tips. Ships as Los Tios, Long Island Taxi and more.</p>
       </div>
-      <p>
-        10 chat tools in one app: direct chat without saving numbers, status saver, Chat Report, video splitter,
-        cleaner and bulk messages, with dark mode, 6 themes and 6 languages. Designed, built and released end to end.
-      </p>
-      <p class="stack"><b>Stack:</b> Kotlin, Android SDK, AdMob · <a href="https://play.google.com/store/apps/details?id=com.watoolbox.app">Google Play</a></p>
-    </div>
-    <div class="entry">
-      <div class="entry-head">
-        <h3>InvoiceFlow <span class="org">· Android app</span></h3>
-        <span class="meta">In development</span>
+      <div class="entry">
+        <h3 class="entry-head"><span><b>SmartPOS</b> <span class="org">· Restaurant &amp; retail</span></span></h3>
+        <p>Live tables, table orders, split bills, barcode scanning and baskets to the till. English and Spanish.</p>
       </div>
-      <p>Invoice, estimate and receipt app for freelancers and small businesses. <span class="stack"><b>Stack:</b> Kotlin, Jetpack Compose</span></p>
+      <div class="entry">
+        <h3 class="entry-head"><span><b>Lingrio</b> <span class="org">· Sales CRM</span></span></h3>
+        <p>Unified inbox for WhatsApp, Instagram, email and web chat; pipeline board; in-app WhatsApp calls.</p>
+      </div>
+      <div class="entry">
+        <h3 class="entry-head"><span><b>FacialClock</b> <span class="org">· Attendance</span></span></h3>
+        <p>Face check-in and breaks on a shared tablet, with location-stamped check-ins.</p>
+      </div>
+      <div class="entry">
+        <h3 class="entry-head"><span><b>Chat Toolbox</b> <span class="org">· My own product</span></span></h3>
+        <p>10 chat tools in one app, with dark mode, 6 themes, 6 languages and a Pro upgrade. Kotlin, AdMob.</p>
+      </div>
+      <div class="entry">
+        <h3 class="entry-head"><span><b>Kalyvor</b> <span class="org">· Co-founder · <a href="https://kalyvor.com/">kalyvor.com</a></span></span></h3>
+        <p>Productivity web platform: online tools for PDFs, images, documents and developers. Next.js, TypeScript.</p>
+      </div>
     </div>
   </section>
 
   <section>
     <h2>Skills</h2>
     <dl class="skills">
-      <dt>Android</dt><dd>Kotlin, Java, Jetpack Compose, Android SDK, Google Maps SDK, MQTT, MVVM, Clean Architecture</dd>
-      <dt>Web</dt><dd>Next.js, React, TypeScript, Tailwind CSS, Node.js</dd>
-      <dt>Backend &amp; Cloud</dt><dd>REST APIs, Firebase, AWS, push messaging</dd>
-      <dt>Tools</dt><dd>Git, GitHub, Android Studio, VS Code</dd>
+      <dt>Android</dt><dd>Java, Kotlin, Jetpack Compose, Coroutines &amp; Flow, Retrofit, Room, CameraX, ML Kit, Google Maps SDK, Media3, MVVM, Clean Architecture</dd>
+      <dt>Real-time &amp; voice</dt><dd>MQTT, SignalR, WebRTC, Firebase Cloud Messaging, long-running background services</dd>
+      <dt>Cloud &amp; backend</dt><dd>Firebase, AWS (Rekognition, Amplify), REST APIs</dd>
+      <dt>Web &amp; tools</dt><dd>Next.js, React, TypeScript, Tailwind CSS, Node.js · Git, Android Studio, Play Console</dd>
     </dl>
   </section>
 

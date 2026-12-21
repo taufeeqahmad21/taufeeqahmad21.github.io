@@ -50,6 +50,7 @@ export function ProjectShowcase({ project, index, total }: ProjectShowcaseProps)
           <div className="flex flex-wrap items-center gap-2">
             <ProjectStatusBadge project={project} />
             <Badge variant={project.platform === "android" ? "violet" : "accent"}>{project.category}</Badge>
+            {project.builtAt && <Badge variant="outline">Built at {project.builtAt}</Badge>}
           </div>
           <span className="font-mono text-xs text-fg-subtle">
             <span className="text-fg">{number}</span> / {String(total).padStart(2, "0")}
@@ -60,7 +61,11 @@ export function ProjectShowcase({ project, index, total }: ProjectShowcaseProps)
         <div className="relative px-5 pt-8 sm:px-10 sm:pt-12">
           {preview.kind === "screenshots" && (
             <div className="pb-6 lg:pb-14">
-              <ScreenshotGallery images={preview.images} label={`${project.name} screenshots`} />
+              <ScreenshotGallery
+                images={preview.images}
+                label={`${project.name} screenshots`}
+                orientation={preview.orientation}
+              />
             </div>
           )}
           {preview.kind === "image" && (

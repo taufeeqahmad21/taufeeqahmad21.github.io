@@ -71,7 +71,7 @@ export function Hero() {
 
             <Reveal onMount delay={0.55} className="mt-9 flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
               <Magnetic>
-                <ButtonLink href="#experience" size="lg" trailingIcon={<ButtonArrow />} className="w-full sm:w-auto">
+                <ButtonLink href="#work" size="lg" trailingIcon={<ButtonArrow />} className="w-full sm:w-auto">
                   See My Work
                 </ButtonLink>
               </Magnetic>

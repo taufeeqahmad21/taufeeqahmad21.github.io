@@ -9,8 +9,11 @@ const statusLabel: Record<Project["status"], string> = {
   "in-development": "In development",
 };
 
-const chatToolbox = getProject("chat-toolbox");
-const peekShot = chatToolbox.preview.kind === "screenshots" ? chatToolbox.preview.images[1] : null;
+/** A cross-section of what I ship: dispatch, POS, CRM, a consumer app and a web platform. */
+const heroProducts = ["mtr-driver", "smartpos", "lingrio", "chat-toolbox", "kalyvor"].map(getProject);
+
+const smartPos = getProject("smartpos");
+const peekShot = smartPos.preview.kind === "screenshots" ? smartPos.preview.images[1] : null;
 
 /**
  * Hero composition: a "product console" listing the real products with their real icons
@@ -39,9 +42,9 @@ export function HeroVisual() {
               <span className="size-2.5 rounded-full bg-surface-4" />
               <span className="size-2.5 rounded-full bg-surface-4" />
             </div>
-            <span className="font-mono text-[0.6875rem] text-fg-subtle">~/products</span>
+            <span className="font-mono text-[0.6875rem] text-fg-subtle">~/shipped</span>
           </div>
-          <span className="font-mono text-[0.6875rem] text-fg-subtle">{projects.length} products</span>
+          <span className="font-mono text-[0.6875rem] text-fg-subtle">{projects.length} apps</span>
         </div>
 
         {/* code fragment */}
@@ -63,7 +66,7 @@ export function HeroVisual() {
 
         {/* product rows */}
         <ul className="divide-y divide-line">
-          {projects.map((project) => {
+          {heroProducts.map((project) => {
             const released = project.status !== "in-development";
             return (
               <li key={project.slug} className="flex items-center gap-4 px-5 py-4">

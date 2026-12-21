@@ -27,7 +27,17 @@ export function MediaCaption({ children, real = false, className }: { children: 
  * Store screenshots as a row of phones. On small screens it's a swipeable strip (with the
  * next screenshot peeking in); from lg up all screenshots sit in one staggered row.
  */
-export function ScreenshotGallery({ images, label }: { images: ProjectScreenshot[]; label: string }) {
+export function ScreenshotGallery({
+  images,
+  label,
+  orientation = "portrait",
+}: {
+  images: ProjectScreenshot[];
+  label: string;
+  /** "landscape" for tablet apps: wider frames, two to a row. */
+  orientation?: "portrait" | "landscape";
+}) {
+  const landscape = orientation === "landscape";
   return (
     <ul
       aria-label={label}
@@ -37,7 +47,10 @@ export function ScreenshotGallery({ images, label }: { images: ProjectScreenshot
         <li
           key={image.alt}
           className={cn(
-            "relative aspect-[9/16] w-[58%] shrink-0 snap-center overflow-hidden rounded-2xl border border-line-strong bg-surface-2 shadow-raised transition-transform duration-(--duration-image) ease-(--ease-out-expo) sm:w-[34%] lg:w-[17.5%]",
+            "relative shrink-0 snap-center overflow-hidden rounded-2xl border border-line-strong bg-surface-2 shadow-raised transition-transform duration-(--duration-image) ease-(--ease-out-expo)",
+            landscape
+              ? "aspect-[20/9] w-[88%] sm:w-[70%] lg:w-[44%]"
+              : "aspect-[9/16] w-[58%] sm:w-[34%] lg:w-[17.5%]",
             // Odd screenshots sit lower for a staggered row; every screenshot lifts 8px on hover.
             i % 2 === 1 ? "lg:translate-y-8 lg:hover:translate-y-6" : "lg:hover:-translate-y-2",
           )}
@@ -46,7 +59,11 @@ export function ScreenshotGallery({ images, label }: { images: ProjectScreenshot
             src={image.src}
             alt={image.alt}
             fill
-            sizes="(min-width: 1024px) 210px, (min-width: 640px) 34vw, 58vw"
+            sizes={
+              landscape
+                ? "(min-width: 1024px) 520px, (min-width: 640px) 70vw, 88vw"
+                : "(min-width: 1024px) 210px, (min-width: 640px) 34vw, 58vw"
+            }
             className="object-cover"
           />
         </li>

@@ -13,13 +13,13 @@ export const profile: Profile = {
   title: "Senior Android Developer",
   secondaryExpertise: "Full-Stack Web Development",
   positioning:
-    "Senior Android Developer with 8+ years building real-time, location-based apps for ride-hailing and taxi platforms.",
-  headline: "I build real-time Android apps that keep cities moving.",
-  headlineAccents: ["real-time", "moving"],
+    "Senior Android Developer with 8+ years shipping production apps that businesses run on: dispatch and booking, restaurant POS, sales CRM and workplace attendance.",
+  headline: "I build the Android apps businesses run on.",
+  headlineAccents: ["businesses run on."],
   intro:
-    "I'm Taufeeq Ahmad, a Senior Android Developer with 8+ years on ride-hailing and taxi platforms: live driver tracking, booking, dispatch and in-trip messaging. I also design and ship my own products for Android and the web.",
+    "I'm Taufeeq Ahmad, a Senior Android Developer with 8+ years in Java and Kotlin. At My Taxi Ride I've shipped the driver and booking apps for US taxi companies, a restaurant POS staff app, a sales CRM with in-app calling and a face check-in attendance app. I also build my own products for Android and the web.",
   availability: {
-    label: "Open to senior Android roles · Remote",
+    label: "Open to senior Android roles & freelance work · Remote",
     isPlaceholder: false,
   },
   email,

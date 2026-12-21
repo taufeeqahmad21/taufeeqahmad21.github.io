@@ -57,8 +57,11 @@ export type ProjectScreenshot = { src: StaticImageData; alt: string };
 export type ProjectPreview =
   /** A real website screenshot, shown in a browser frame. Import it statically so basePath is handled for you. */
   | { kind: "image"; src: StaticImageData; alt: string; caption: string }
-  /** Real app screenshots (e.g. from the store listing), shown side by side. Tablet apps use "landscape". */
-  | { kind: "screenshots"; images: ProjectScreenshot[]; caption: string; orientation?: "portrait" | "landscape" }
+  /**
+   * Real app screenshots (e.g. from the store listing), shown side by side, uncropped. Match the frame to the
+   * screenshots: "portrait" is 9:16 (default), "tall" is 9:20 (modern phones), "landscape" is for tablet apps.
+   */
+  | { kind: "screenshots"; images: ProjectScreenshot[]; caption: string; orientation?: "portrait" | "tall" | "landscape" }
   /** A built-in, code-drawn illustration used until real screenshots exist. */
   | { kind: "mockup"; variant: "web-tools" | "android-invoice" | "android-generic" };
 

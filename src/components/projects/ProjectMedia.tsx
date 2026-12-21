@@ -34,8 +34,8 @@ export function ScreenshotGallery({
 }: {
   images: ProjectScreenshot[];
   label: string;
-  /** "landscape" for tablet apps: wider frames, two to a row. */
-  orientation?: "portrait" | "landscape";
+  /** "tall" for 9:20 phone screenshots; "landscape" for tablet apps (wider frames, two to a row). */
+  orientation?: "portrait" | "tall" | "landscape";
 }) {
   const landscape = orientation === "landscape";
   return (
@@ -50,7 +50,9 @@ export function ScreenshotGallery({
             "relative shrink-0 snap-center overflow-hidden rounded-2xl border border-line-strong bg-surface-2 shadow-raised transition-transform duration-(--duration-image) ease-(--ease-out-expo)",
             landscape
               ? "aspect-[20/9] w-[88%] sm:w-[70%] lg:w-[44%]"
-              : "aspect-[9/16] w-[58%] sm:w-[34%] lg:w-[17.5%]",
+              : orientation === "tall"
+                ? "aspect-[9/20] w-[52%] sm:w-[30%] lg:w-[16%]"
+                : "aspect-[9/16] w-[58%] sm:w-[34%] lg:w-[17.5%]",
             // Odd screenshots sit lower for a staggered row; every screenshot lifts 8px on hover.
             i % 2 === 1 ? "lg:translate-y-8 lg:hover:translate-y-6" : "lg:hover:-translate-y-2",
           )}

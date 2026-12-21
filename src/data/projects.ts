@@ -24,11 +24,11 @@ import mtrDriver2 from "@/assets/projects/mtr-driver-2.jpg";
 import mtrDriver3 from "@/assets/projects/mtr-driver-3.jpg";
 import mtrDriver4 from "@/assets/projects/mtr-driver-4.jpg";
 import mtrIcon from "@/assets/projects/mtr-icon.png";
-import smartPos1 from "@/assets/projects/smartpos-1-tables.jpg";
-import smartPos2 from "@/assets/projects/smartpos-2-menu.jpg";
-import smartPos3 from "@/assets/projects/smartpos-3-review.jpg";
-import smartPos4 from "@/assets/projects/smartpos-4-search.jpg";
-import smartPos5 from "@/assets/projects/smartpos-5-store.jpg";
+import smartPos1 from "@/assets/projects/smartpos-01-tables.jpg";
+import smartPos2 from "@/assets/projects/smartpos-02-menu.jpg";
+import smartPos3 from "@/assets/projects/smartpos-03-send.jpg";
+import smartPos4 from "@/assets/projects/smartpos-04-search.jpg";
+import smartPos5 from "@/assets/projects/smartpos-05-carts.jpg";
 import smartPosIcon from "@/assets/projects/smartpos-icon.png";
 
 /**
@@ -71,6 +71,7 @@ export const projects: Project[] = [
     links: { live: "https://play.google.com/store/apps/details?id=com.passenger.mytaxi", source: null },
     preview: {
       kind: "screenshots",
+      orientation: "tall",
       caption: "Screenshots · Google Play",
       images: [
         { src: mtrDriver1, alt: "MTR Driver sign-in screen with company selection" },
@@ -101,6 +102,7 @@ export const projects: Project[] = [
     links: { live: "https://play.google.com/store/apps/details?id=com.mtr.lostios", source: null },
     preview: {
       kind: "screenshots",
+      orientation: "tall",
       caption: "Screenshots · Google Play (Los Tios)",
       images: [
         { src: mtrCustomer1, alt: "Taxi booking home screen with ride, package, hourly and reserve options" },
@@ -135,11 +137,11 @@ export const projects: Project[] = [
       kind: "screenshots",
       caption: "Screenshots · Google Play",
       images: [
-        { src: smartPos1, alt: "SmartPOS tables screen showing live table status" },
-        { src: smartPos2, alt: "SmartPOS new order screen with the menu and quantities" },
-        { src: smartPos3, alt: "SmartPOS review order screen before sending to the table" },
-        { src: smartPos4, alt: "SmartPOS product search with prices and stock" },
-        { src: smartPos5, alt: "SmartPOS store screen for scanning items into a cart" },
+        { src: smartPos1, alt: "SmartPOS: every table, live, with occupied and free tables" },
+        { src: smartPos2, alt: "SmartPOS: taking an order from the menu in seconds" },
+        { src: smartPos3, alt: "SmartPOS: reviewing an order, then sending it to the table" },
+        { src: smartPos4, alt: "SmartPOS: product search with prices and stock" },
+        { src: smartPos5, alt: "SmartPOS: a cart sent straight to the cashier" },
       ],
     },
     featured: true,

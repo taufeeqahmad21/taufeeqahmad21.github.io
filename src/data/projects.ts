@@ -15,14 +15,17 @@ import lingrio2 from "@/assets/projects/lingrio-2.jpg";
 import lingrio3 from "@/assets/projects/lingrio-3.jpg";
 import lingrio4 from "@/assets/projects/lingrio-4.jpg";
 import lingrioIcon from "@/assets/projects/lingrio-icon.png";
-import mtrCustomer1 from "@/assets/projects/mtr-customer-1.jpg";
-import mtrCustomer2 from "@/assets/projects/mtr-customer-2.jpg";
-import mtrCustomer3 from "@/assets/projects/mtr-customer-3.jpg";
-import mtrCustomer4 from "@/assets/projects/mtr-customer-4.jpg";
-import mtrDriver1 from "@/assets/projects/mtr-driver-1.jpg";
-import mtrDriver2 from "@/assets/projects/mtr-driver-2.jpg";
-import mtrDriver3 from "@/assets/projects/mtr-driver-3.jpg";
-import mtrDriver4 from "@/assets/projects/mtr-driver-4.jpg";
+import mtrCustomer1 from "@/assets/projects/mtr-customer-01-home.jpg";
+import mtrCustomer2 from "@/assets/projects/mtr-customer-02-vehicle.jpg";
+import mtrCustomer3 from "@/assets/projects/mtr-customer-03-payment.jpg";
+import mtrCustomer4 from "@/assets/projects/mtr-customer-04-search.jpg";
+import mtrCustomer5 from "@/assets/projects/mtr-customer-05-package.jpg";
+import mtrDriver1 from "@/assets/projects/mtr-driver-01-dashboard.jpg";
+import mtrDriver2 from "@/assets/projects/mtr-driver-02-pickup.jpg";
+import mtrDriver3 from "@/assets/projects/mtr-driver-03-create-job.jpg";
+import mtrDriver4 from "@/assets/projects/mtr-driver-04-push-to-talk.jpg";
+import mtrDriver5 from "@/assets/projects/mtr-driver-05-payments.jpg";
+import mtrCustomerIcon from "@/assets/projects/mtr-customer-icon.png";
 import mtrIcon from "@/assets/projects/mtr-icon.png";
 import smartPos1 from "@/assets/projects/smartpos-01-tables.jpg";
 import smartPos2 from "@/assets/projects/smartpos-02-menu.jpg";
@@ -71,13 +74,13 @@ export const projects: Project[] = [
     links: { live: "https://play.google.com/store/apps/details?id=com.passenger.mytaxi", source: null },
     preview: {
       kind: "screenshots",
-      orientation: "tall",
       caption: "Screenshots · Google Play",
       images: [
-        { src: mtrDriver1, alt: "MTR Driver sign-in screen with company selection" },
-        { src: mtrDriver2, alt: "MTR Driver dashboard with new job requests to accept or decline" },
-        { src: mtrDriver3, alt: "MTR Driver turn-by-turn navigation to the pickup" },
-        { src: mtrDriver4, alt: "MTR Driver push-to-talk screen for talking to dispatch" },
+        { src: mtrDriver1, alt: "MTR Driver: new trip requests on the dashboard, to accept or decline" },
+        { src: mtrDriver2, alt: "MTR Driver: heading to the pickup, with the amount to collect" },
+        { src: mtrDriver3, alt: "MTR Driver: creating a job by picking the route on the map" },
+        { src: mtrDriver4, alt: "MTR Driver: push-to-talk to dispatch, press and hold" },
+        { src: mtrDriver5, alt: "MTR Driver: fees and pending payments broken down" },
       ],
     },
     featured: true,
@@ -91,24 +94,25 @@ export const projects: Project[] = [
     platform: "android",
     status: "published",
     description:
-      "The customer app for My Taxi Ride's taxi and car service clients, live on Google Play under several US taxi brands, including Los Tios, Long Island Taxi and Chia Taxi. Customers book a ride or a package delivery, hire by the hour or reserve ahead, track their driver on the map, then rate the trip and tip.",
+      "The customer app for My Taxi Ride's taxi and car service clients, live on Google Play as MTR Customer and under several US taxi brands, including Los Tios, Long Island Taxi and Chia Taxi. Customers book a ride or a package delivery, hire by the hour or reserve ahead, track their driver on the map, then rate the trip and tip.",
     details: [
       { label: "Architecture", text: "One white-label base app, released as a separately branded app for each taxi company." },
       { label: "My role", text: "Booking flow, maps and driver tracking, in-trip chat and calls, and each branded release." },
     ],
     features: ["Ride", "Package delivery", "Hourly hire", "Reservations", "Live driver tracking", "Ratings & tips"],
     technologies: ["Java", "Google Maps SDK", "MQTT", "Firebase", "Retrofit"],
+    icon: mtrCustomerIcon,
     tint: "emerald",
-    links: { live: "https://play.google.com/store/apps/details?id=com.mtr.lostios", source: null },
+    links: { live: "https://play.google.com/store/apps/details?id=com.mtr.user", source: null },
     preview: {
       kind: "screenshots",
-      orientation: "tall",
-      caption: "Screenshots · Google Play (Los Tios)",
+      caption: "Screenshots · Google Play",
       images: [
-        { src: mtrCustomer1, alt: "Taxi booking home screen with ride, package, hourly and reserve options" },
-        { src: mtrCustomer2, alt: "Booking a ride: choosing a vehicle type with prices" },
-        { src: mtrCustomer3, alt: "Driver on the way, with chat and call buttons and the trip price" },
-        { src: mtrCustomer4, alt: "Trip complete: star rating and tip for the driver" },
+        { src: mtrCustomer1, alt: "MTR Customer: home screen with ride, package, hourly and reserve" },
+        { src: mtrCustomer2, alt: "MTR Customer: choosing a vehicle, including wheelchair access" },
+        { src: mtrCustomer3, alt: "MTR Customer: paying by wallet, card or cash" },
+        { src: mtrCustomer4, alt: "MTR Customer: finding a driver near you" },
+        { src: mtrCustomer5, alt: "MTR Customer: sending or tracking a package" },
       ],
     },
     featured: true,
